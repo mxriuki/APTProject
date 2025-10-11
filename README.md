@@ -31,13 +31,13 @@ Welcome to **Victor Muriuki's Personal Web Page**, a modern, visually stunning p
 
 project-root/
 │
-├─ index.html              # Home page
-├─ protocols.html          # Communication Protocols page
-├─ style.css               # Main CSS file for styling & animations
-├─ images/                 # Folder containing all images
+├─ index.html              
+├─ protocols.html          
+├─ style.css               
+├─ images/                
 │   ├─ setup.webp
 │   └─ maxresdefault.jpg
-└─ README.md               # This file
+└─ README.md               
 
 
 
